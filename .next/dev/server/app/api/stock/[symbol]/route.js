@@ -1,0 +1,12 @@
+var R=require("../../../../chunks/[turbopack]_runtime.js")("server/app/api/stock/[symbol]/route.js")
+R.c("server/chunks/node_modules_next_40bee8fa._.js")
+R.c("server/chunks/node_modules_@deno_shim-deno_dist_a2090ba4._.js")
+R.c("server/chunks/node_modules_yahoo-finance2_esm_0658ceb0._.js")
+R.c("server/chunks/node_modules_tough-cookie_dist_41386c00._.js")
+R.c("server/chunks/node_modules_tldts_dist_es6_4d2e8e42._.js")
+R.c("server/chunks/node_modules_@supabase_auth-js_dist_module_02e1b12e._.js")
+R.c("server/chunks/[root-of-the-server]__5b992276._.js")
+R.c("server/chunks/[root-of-the-server]__355f7656._.js")
+R.c("server/chunks/_next-internal_server_app_api_stock_[symbol]_route_actions_92c3da8e.js")
+R.m("[project]/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/src/app/api/stock/[symbol]/route.ts [app-route] (ecmascript)\" } [app-route] (ecmascript)")
+module.exports=R.m("[project]/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/src/app/api/stock/[symbol]/route.ts [app-route] (ecmascript)\" } [app-route] (ecmascript)").exports

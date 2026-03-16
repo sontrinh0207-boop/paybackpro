@@ -1,0 +1,3 @@
+{
+  "/api/favorites/[symbol]/route": "app/api/favorites/[symbol]/route.js"
+}

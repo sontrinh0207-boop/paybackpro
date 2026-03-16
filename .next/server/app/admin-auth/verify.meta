@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/admin-auth/layout,_N_T_/admin-auth/verify/layout,_N_T_/admin-auth/verify/page,_N_T_/admin-auth/verify"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/admin-auth/verify/__PAGE__",
+    "/admin-auth/verify",
+    "/admin-auth",
+    "/_index",
+    "/_head"
+  ]
+}

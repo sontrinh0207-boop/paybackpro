@@ -1,0 +1,3 @@
+{
+  "/api/cron/weekly-picks/route": "app/api/cron/weekly-picks/route.js"
+}

@@ -1,0 +1,10 @@
+{
+  "/api/email/subscribe/route": "app/api/email/subscribe/route.js",
+  "/api/stock/[symbol]/history/route": "app/api/stock/[symbol]/history/route.js",
+  "/api/stock/[symbol]/quote/route": "app/api/stock/[symbol]/quote/route.js",
+  "/api/stock/[symbol]/route": "app/api/stock/[symbol]/route.js",
+  "/api/stock/top-picks/route": "app/api/stock/top-picks/route.js",
+  "/login/page": "app/login/page.js",
+  "/page": "app/page.js",
+  "/stock/[symbol]/page": "app/stock/[symbol]/page.js"
+}

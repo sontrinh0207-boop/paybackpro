@@ -1,0 +1,3 @@
+{
+  "/api/admin/auth/setup-totp/route": "app/api/admin/auth/setup-totp/route.js"
+}

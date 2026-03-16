@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///Users/sontrinh/Documents/PaybackPro/paybackpro/src/app/admin-auth/layout.tsx"],"sourcesContent":["/**\n * Copyright (c) 2024-2026 Louis De Gong LLC. All rights reserved.\n */\n\nexport const metadata = {\n  title: 'Admin - PickStocks',\n  robots: 'noindex, nofollow',\n};\n\ninterface AuthLayoutProps {\n  children: React.ReactNode;\n}\n\n/**\n * Simple layout for admin auth pages (setup, verify, setup-2fa)\n * These pages don't require full admin authentication\n */\nexport default function AuthLayout({ children }: AuthLayoutProps) {\n  return <>{children}</>;\n}\n"],"names":[],"mappings":"AAAA;;CAEC;;;;;;;;AAEM,MAAM,WAAW;IACtB,OAAO;IACP,QAAQ;AACV;AAUe,SAAS,WAAW,EAAE,QAAQ,EAAmB;IAC9D,qBAAO;kBAAG;;AACZ"}}]
+}

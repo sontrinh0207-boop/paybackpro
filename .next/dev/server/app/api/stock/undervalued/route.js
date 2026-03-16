@@ -1,0 +1,11 @@
+var R=require("../../../../chunks/[turbopack]_runtime.js")("server/app/api/stock/undervalued/route.js")
+R.c("server/chunks/node_modules_next_4f214c9a._.js")
+R.c("server/chunks/node_modules_@deno_shim-deno_dist_a2090ba4._.js")
+R.c("server/chunks/node_modules_yahoo-finance2_esm_0658ceb0._.js")
+R.c("server/chunks/node_modules_tough-cookie_dist_41386c00._.js")
+R.c("server/chunks/node_modules_tldts_dist_es6_4d2e8e42._.js")
+R.c("server/chunks/node_modules_06ef67b3._.js")
+R.c("server/chunks/[root-of-the-server]__fd34d4d6._.js")
+R.c("server/chunks/_next-internal_server_app_api_stock_undervalued_route_actions_193050cf.js")
+R.m("[project]/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/src/app/api/stock/undervalued/route.ts [app-route] (ecmascript)\" } [app-route] (ecmascript)")
+module.exports=R.m("[project]/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/src/app/api/stock/undervalued/route.ts [app-route] (ecmascript)\" } [app-route] (ecmascript)").exports

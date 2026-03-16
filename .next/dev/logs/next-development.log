@@ -1,0 +1,20 @@
+[00:00:01.088] Server  WARN    ⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+[00:00:01.152] Server  LOG     ✓ Ready in 974ms
+[01:14:25.144] Server  LOG     Please consider completing the survey at https://bit.ly/yahoo-finance-api-feedback if you haven't already; for more info see https://github.com/gadicc/yahoo-finance2/issues/764#issuecomment-2056623851.  This will only be shown once, but you can suppress this message in future with `new YahooFinance({ suppressNotices: ['yahooSurvey'] })`.
+[01:14:29.533] Browser LOG     [Auth] State changed: INITIAL_SESSION
+[01:14:30.237] Browser LOG     [Auth] State changed: INITIAL_SESSION
+[01:14:46.549] Browser LOG     [Auth] State changed: INITIAL_SESSION
+[01:14:47.015] Browser LOG     [Auth] State changed: INITIAL_SESSION
+[01:14:58.991] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:14:59.125] Browser LOG     [Auth] State changed: INITIAL_SESSION
+[01:15:08.393] Server  ERROR   [Email Subscribe] Database error: {}
+[01:15:13.251] Server  LOG     Please consider completing the survey at https://bit.ly/yahoo-finance-api-feedback if you haven't already; for more info see https://github.com/gadicc/yahoo-finance2/issues/764#issuecomment-2056623851.  This will only be shown once, but you can suppress this message in future with `new YahooFinance({ suppressNotices: ['yahooSurvey'] })`.
+[01:15:13.530] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[01:15:13.530] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:03:00.657] Browser LOG     [Auth] State changed: INITIAL_SESSION

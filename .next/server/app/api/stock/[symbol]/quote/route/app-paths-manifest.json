@@ -1,0 +1,3 @@
+{
+  "/api/stock/[symbol]/quote/route": "app/api/stock/[symbol]/quote/route.js"
+}

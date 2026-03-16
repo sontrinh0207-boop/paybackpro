@@ -1,0 +1,3 @@
+{
+  "/api/stock/undervalued/route": "app/api/stock/undervalued/route.js"
+}

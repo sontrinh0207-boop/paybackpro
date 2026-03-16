@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///Users/sontrinh/Documents/PaybackPro/paybackpro/src/app/error.tsx"],"sourcesContent":["'use client';\n\nexport default function Error({\n  error,\n  reset,\n}: {\n  error: Error & { digest?: string };\n  reset: () => void;\n}) {\n  return (\n    <div className=\"min-h-screen bg-black text-white flex items-center justify-center\">\n      <div className=\"text-center max-w-md px-4\">\n        <h2 className=\"text-2xl font-bold mb-4\">Something went wrong</h2>\n        <p className=\"text-gray-400 mb-6\">\n          {error.message || 'An unexpected error occurred'}\n        </p>\n        <button\n          onClick={reset}\n          className=\"px-6 py-3 bg-[#00D64F] text-black font-semibold rounded-lg hover:bg-[#00FF5F] transition-colors\"\n        >\n          Try again\n        </button>\n      </div>\n    </div>\n  );\n}\n"],"names":[],"mappings":";;;;;AAAA;;AAEe,SAAS,MAAM,EAC5B,KAAK,EACL,KAAK,EAIN;IACC,qBACE,8OAAC;QAAI,WAAU;kBACb,cAAA,8OAAC;YAAI,WAAU;;8BACb,8OAAC;oBAAG,WAAU;8BAA0B;;;;;;8BACxC,8OAAC;oBAAE,WAAU;8BACV,MAAM,OAAO,IAAI;;;;;;8BAEpB,8OAAC;oBACC,SAAS;oBACT,WAAU;8BACX;;;;;;;;;;;;;;;;;AAMT"}}]
+}

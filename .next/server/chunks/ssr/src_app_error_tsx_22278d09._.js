@@ -1,0 +1,3 @@
+module.exports=[23953,a=>{"use strict";var b=a.i(87924);function c({error:a,reset:c}){return(0,b.jsx)("div",{className:"min-h-screen bg-black text-white flex items-center justify-center",children:(0,b.jsxs)("div",{className:"text-center max-w-md px-4",children:[(0,b.jsx)("h2",{className:"text-2xl font-bold mb-4",children:"Something went wrong"}),(0,b.jsx)("p",{className:"text-gray-400 mb-6",children:a.message||"An unexpected error occurred"}),(0,b.jsx)("button",{onClick:c,className:"px-6 py-3 bg-[#00D64F] text-black font-semibold rounded-lg hover:bg-[#00FF5F] transition-colors",children:"Try again"})]})})}a.s(["default",()=>c])}];
+
+//# sourceMappingURL=src_app_error_tsx_22278d09._.js.map
